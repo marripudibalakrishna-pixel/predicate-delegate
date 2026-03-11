@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "predicate delegate", "predicate delegate.csproj", "{9316BF23-199E-4FAE-80FE-A47005813410}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9316BF23-199E-4FAE-80FE-A47005813410}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9316BF23-199E-4FAE-80FE-A47005813410}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9316BF23-199E-4FAE-80FE-A47005813410}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9316BF23-199E-4FAE-80FE-A47005813410}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5BB6EAD5-3B85-4C57-A7AF-FF5ECF84CA99}
+	EndGlobalSection
+EndGlobal
